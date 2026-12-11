@@ -1,78 +1,203 @@
-<!DOCTYPE html>
-<html lang="sk">
+<!doctype html>
+<html lang="cs">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QBITI | Prichádzame čoskoro</title>
-    
-    <!-- Premium Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@800;900&family=Pacifico&display=swap" rel="stylesheet">
-    
-    <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="favicon.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QBITI | Výkup firemní IT techniky</title>
+<meta name="description" content="Výkup vyřazené firemní IT techniky. Vykupujeme notebooky, počítače, monitory a servery od firem a institucí, včetně odvozu a výmazu dat na vyžádání.">
+<link rel="canonical" href="https://www.qbiti.cz/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.qbiti.cz/">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:site_name" content="QBITI">
+<meta property="og:title" content="QBITI | Výkup firemní IT techniky">
+<meta property="og:description" content="Výkup vyřazené firemní IT techniky. Zajistíme odvoz a na vyžádání i bezpečný výmaz dat.">
+<meta name="theme-color" content="#f6f8f9">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/jpeg" href="/favicon.png">
+<link rel="apple-touch-icon" href="/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600&family=Geist:wght@400;500&display=swap">
+<link rel="stylesheet" href="/styles.css">
+<script>
+  // Animations only run when the page script is there to finish them; otherwise show everything.
+  (function (r) {
+    if (!('IntersectionObserver' in window)) return;
+    r.classList.add('js');
+    setTimeout(function () { if (!r.classList.contains('ui')) r.classList.remove('js'); }, 3000);
+  })(document.documentElement);
+</script>
+<script src="/ui.js" defer></script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "/vendor/three-0.160.0/three.module.min.js",
+    "three/addons/": "/vendor/three-0.160.0/addons/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Qbiti Solutions s.r.o.",
+  "alternateName": "QBITI",
+  "url": "https://www.qbiti.cz/",
+  "telephone": "+420733676752",
+  "logo": "https://www.qbiti.cz/logo.png",
+  "email": "qbiti@qbiti.cz",
+  "taxID": "CZ23081589",
+  "identifier": "23081589",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kurta Konráda 2517/1",
+    "addressLocality": "Praha 9",
+    "postalCode": "190 00",
+    "addressCountry": "CZ"
+  }
+}
+</script>
 </head>
 <body>
-    <!-- Background Elements -->
-    <div class="mesh-bg"></div>
-    <div class="glow-orb top"></div>
-    <div class="glow-orb bottom"></div>
-    
-    <div class="scroll-container" id="scrollContainer">
-        <div class="hero-wrapper">
-            <main class="container">
-                <div class="logo-container">
-                    <h1 class="logo-text">
-                        <span class="animated-q">Q</span><span class="logo-remainder">BITI</span>
-                    </h1>
-                </div>
-                <div class="contact">
-                    <a href="mailto:qbiti@qbiti.cz" class="btn">qbiti@qbiti.cz</a>
-                </div>
-            </main>
-            
-            <button id="goDown" class="scroll-arrow" aria-label="Zoobraziť viac">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
-            </button>
-        </div>
 
-        <!-- Repasit Portal Section -->
-        <section id="repasit" class="repasit-section">
-            <button id="goUp" class="scroll-arrow up-arrow" aria-label="Naspäť hore">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg>
-            </button>
-            <div class="container secondary-container">
-                <div class="logo-group-repasit">
-                    <span class="logo-repasit">REPAS<span class="accent-repasit">it</span></span>
-                    <span class="sub-logo-repasit">by QBITI</span>
-                </div>
-                <p class="repasit-desc">Prémiová repasovaná technika pre firmy aj domácnosti.</p>
-                <a href="https://repasit.cz" class="btn btn-primary" target="_blank" rel="noopener">Navštíviť E-shop</a>
-            </div>
-        </section>
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="#"><img src="/logo.png" alt="QBITI" width="942" height="247" fetchpriority="high"></a>
+    <nav aria-label="Hlavní navigace">
+      <a href="#postup">Jak to funguje</a>
+      <a href="#technika">Co vykupujeme</a>
+      <a href="#data">Data</a>
+    </nav>
+    <a class="btn btn-sm" href="#kontakt">Získat nabídku</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <h1>
+      <span class="line"><span>Výkup vyřazené</span></span>
+      <span class="line"><span>firemní IT techniky<em>.</em></span></span>
+    </h1>
+    <div class="hero-foot">
+      <p class="lead rise">Nejekologičtější není likvidace, ale&nbsp;zařízení, které poslouží dál.</p>
+      <div class="actions rise">
+        <a class="btn" href="#kontakt">Získat nabídku <span aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#postup">Jak to funguje</a>
+      </div>
     </div>
+    <div class="pitch rise">
+      <h2>Leží vám vyřazená technika roky ve skladu?</h2>
+      <div class="pitch-body">
+        <p>Nebo ji posíláte k&nbsp;ekologické likvidaci? Napište nám. Možný je pravidelný i&nbsp;jednorázový výkup.</p>
+        <p>Spolu s&nbsp;výkupem zajistíme i&nbsp;odvoz ostatního vyřazeného IT vybavení (kabely, klávesnice a&nbsp;další věci nad rámec výkupu). Tato služba platí pro Prahu a&nbsp;okolí.</p>
+      </div>
+    </div>
+  </section>
 
-    <script>
-        document.addEventListener("DOMContentLoaded", () => {
-            setTimeout(() => {
-                document.querySelectorAll('.container').forEach(c => c.classList.add('visible'));
-            }, 150);
-            
-            const btnDown = document.getElementById('goDown');
-            const btnUp = document.getElementById('goUp');
-            const scrollContainer = document.getElementById('scrollContainer');
-            
-            btnDown.addEventListener('click', (e) => {
-                e.preventDefault();
-                scrollContainer.style.transform = 'translateY(-100vh)';
-            });
-            
-            btnUp.addEventListener('click', (e) => {
-                e.preventDefault();
-                scrollContainer.style.transform = 'translateY(0)';
-            });
-        });
-    </script>
+  <section id="postup" class="section wrap">
+    <h2 data-reveal>Výkup ve&nbsp;4&nbsp;krocích</h2>
+    <ol class="steps">
+      <li data-reveal><span class="dot" aria-hidden="true"></span><span class="num">01</span><h3>Pošlete seznam</h3><p>Stačí export z evidence majetku nebo modely a počty kusů.</p></li>
+      <li data-reveal><span class="dot" aria-hidden="true"></span><span class="num">02</span><h3>Získáte nabídku</h3><p>Nezávazně, podle modelu a stavu techniky.</p></li>
+      <li data-reveal><span class="dot" aria-hidden="true"></span><span class="num">03</span><h3>Převezmeme techniku</h3><p>Termín odvozu přizpůsobíme vašemu provozu.</p></li>
+      <li data-reveal><span class="dot" aria-hidden="true"></span><span class="num">04</span><h3>Platba</h3><p>Peníze vám pošleme převodem na účet.</p></li>
+    </ol>
+  </section>
+
+  <section id="technika" class="section wrap">
+    <div class="kinds-head" data-reveal>
+      <h2>Co vykupujeme</h2>
+      <p class="muted">Funkční firemní techniku, od několika kusů po vybavení celých kanceláří.</p>
+    </div>
+    <ul class="kinds">
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="11" width="30" height="20" rx="2"/><path d="M4 36h40l-3 4H7z"/></svg>
+        <span>Notebooky</span>
+      </li>
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="14" width="22" height="22" rx="3"/><rect x="34" y="8" width="8" height="30" rx="2"/><path d="M14 22h10M14 27h6"/></svg>
+        <span>Stolní počítače a&nbsp;mini PC</span>
+      </li>
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="38" height="24" rx="2"/><path d="M24 32v7M16 40h16"/></svg>
+        <span>Monitory</span>
+      </li>
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="7" width="32" height="10" rx="2"/><rect x="8" y="19" width="32" height="10" rx="2"/><rect x="8" y="31" width="32" height="10" rx="2"/><path d="M14 12h2M14 24h2M14 36h2"/></svg>
+        <span>Servery</span>
+      </li>
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="15" y="5" width="18" height="38" rx="4"/><path d="M21 9h6M22 38h4"/></svg>
+        <span>Mobilní telefony</span>
+      </li>
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="6" width="32" height="36" rx="4"/><path d="M22 37h4"/></svg>
+        <span>Tablety</span>
+      </li>
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="20" width="36" height="14" rx="3"/><path d="M12 27h4M20 27h4M30 25v4M34 25v4M24 20v-6M20 14h8"/></svg>
+        <span>Dokovací stanice</span>
+      </li>
+      <li data-reveal>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="17" width="38" height="14" rx="2"/><path d="M11 24h2M16 24h2M21 24h2M26 24h2M35 24h3M14 17v-6M34 17v-6"/></svg>
+        <span>Síťové prvky a&nbsp;další</span>
+      </li>
+    </ul>
+    <p class="kinds-more" data-reveal>Máte jinou techniku? <a href="#kontakt">Napište nám</a>.</p>
+  </section>
+
+  <section id="data" class="explode">
+    <div class="explode-in wrap">
+      <div class="explode-copy">
+        <h2>Firemní data zůstanou v&nbsp;bezpečí</h2>
+        <p>Pracujete s&nbsp;citlivými daty? Na vyžádání každý disk smažeme softwarem, který znemožní obnovu dat. Ke každému disku můžeme dodat záznam o&nbsp;smazání se sériovým číslem.</p>
+      </div>
+      <div class="scene" aria-hidden="true">
+        <canvas id="scene"></canvas>
+        <span class="part-label" data-part="ram" data-side="left">Paměť RAM</span>
+        <span class="part-label accent" data-part="ssd">SSD, data smažeme</span>
+        <span class="part-label" data-part="battery">Baterie</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <h2 data-reveal>Proč firmy volí QBITI</h2>
+    <ul class="benefits">
+      <li data-reveal><h3>Hodnota, která neleží ve skladu</h3><p>Nepotřebná technika každým měsícem ztrácí na hodnotě. Výkupem z ní získáte část zpět.</p></li>
+      <li data-reveal><h3>Méně práce pro vaše IT</h3><p>Odvoz, výmaz dat i dokumentaci zařídíme za vás.</p></li>
+      <li data-reveal><h3>Technika slouží dál</h3><p>Vykoupená zařízení repasujeme a opravujeme.</p></li>
+    </ul>
+  </section>
+
+  <section id="kontakt" class="section wrap">
+    <div class="contact" data-reveal>
+      <h2>Napište nám</h2>
+      <a class="mail" href="mailto:qbiti@qbiti.cz?subject=Popt%C3%A1vka%20v%C3%BDkupu%20techniky">qbiti@qbiti.cz <span aria-hidden="true">↗</span></a>
+      <a class="phone" href="tel:+420733676752">+420 733 676 752</a>
+      <p>Pošlete nám seznam techniky a místo, kde se nachází. Ozveme se s nezávaznou nabídkou.<br>Možná je i&nbsp;osobní schůzka.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <a class="brand brand-foot" href="#"><img src="/logo.png" loading="lazy" alt="QBITI" width="942" height="247"></a>
+  <p>Qbiti Solutions s.r.o., Kurta Konráda 2517/1, 190 00 Praha 9 · <a href="tel:+420733676752">+420 733 676 752</a> · <a href="mailto:qbiti@qbiti.cz">qbiti@qbiti.cz</a></p>
+  <p>IČO 23081589, DIČ CZ23081589, zapsaná u Městského soudu v Praze, oddíl C, vložka 421096</p>
+</footer>
+
+<script>
+  // The 3D laptop needs import maps and WebGL; older browsers get the text-only layout.
+  (function (r) {
+    var ok = window.HTMLScriptElement && HTMLScriptElement.supports && HTMLScriptElement.supports('importmap');
+    if (!ok) { r.classList.add('no-webgl'); return; }
+    var s = document.createElement('script');
+    s.type = 'module';
+    s.src = '/script.js';
+    s.onerror = function () { r.classList.add('no-webgl'); };
+    document.body.appendChild(s);
+  })(document.documentElement);
+</script>
 </body>
 </html>
